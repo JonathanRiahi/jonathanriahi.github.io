@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.dribit.app",
+      "sha256_cert_fingerprints": [
+        "0B:EF:DB:5F:C2:8E:5B:60:41:49:63:2A:62:D8:AB:E5:BF:09:55:E9:38:F1:BC:D6:BE:A1:EF:01:46:CF:3F:13"
+      ]
+    }
+  }
+]
