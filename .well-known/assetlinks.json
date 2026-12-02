@@ -5,7 +5,8 @@
       "namespace": "android_app",
       "package_name": "com.dribit.app",
       "sha256_cert_fingerprints": [
-        "0B:EF:DB:5F:C2:8E:5B:60:41:49:63:2A:62:D8:AB:E5:BF:09:55:E9:38:F1:BC:D6:BE:A1:EF:01:46:CF:3F:13"
+        "0B:EF:DB:5F:C2:8E:5B:60:41:49:63:2A:62:D8:AB:E5:BF:09:55:E9:38:F1:BC:D6:BE:A1:EF:01:46:CF:3F:13",
+        "23:37:FE:82:82:BC:21:70:57:D3:FA:81:0D:A6:DF:67:0C:46:BC:0D:98:F1:AF:54:25:AA:66:6F:F9:85:BE:36"
       ]
     }
   }
